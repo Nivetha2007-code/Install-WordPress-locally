@@ -1,0 +1,5 @@
+1-site-localhost.png
+2-wp-admin-dashboard.png
+3-pages-and-post.png
+4-theme.png
+5-plugin.png
